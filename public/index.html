@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <section class="card">
+      <div class="header">
+        <div>
+          <p class="badge">To-Do App</p>
+          <h1>TaskFlow</h1>
+        </div>
+        <div class="stats">
+          <span id="taskCount">0</span>
+          <small>Tasks</small>
+        </div>
+      </div>
+
+      <form id="taskForm" class="task-form">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Type a new task..."
+          autocomplete="off"
+        />
+        <button type="submit">Add Task</button>
+      </form>
+
+      <p id="message" class="message"></p>
+
+      <div class="list-area">
+        <div class="list-head">
+          <h2>Your Tasks</h2>
+          <button id="clearFilterBtn" class="text-btn" type="button" hidden>
+            Show All
+          </button>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+
+        <div id="emptyState" class="empty-state">
+          <p>No tasks yet.</p>
+          <span>Add your first task above.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
